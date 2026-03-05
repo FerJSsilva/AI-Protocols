@@ -1,0 +1,21 @@
+{
+  "name": "acp-basic-implementation",
+  "version": "1.0.0",
+  "description": "Exemplo educacional do ACP (Agent Communication Protocol) com Ollama e Claude API",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start:server": "node server/index.js",
+    "start:client": "node client/index.js"
+  },
+  "keywords": ["acp", "agent", "protocol", "ollama", "claude", "multi-agent"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ollama": "^0.5.0",
+    "@anthropic-ai/sdk": "^0.24.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {}
+}
